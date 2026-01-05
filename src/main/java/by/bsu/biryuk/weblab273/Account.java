@@ -1,7 +1,9 @@
 package by.bsu.biryuk.weblab273;
 
 import jakarta.persistence.*;
+import lombok.Data;
 
+@Data
 @Entity
 public class Account {
 
